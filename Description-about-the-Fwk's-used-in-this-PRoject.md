@@ -1,0 +1,1 @@
+Page Object model is the design pattern used in this project.
