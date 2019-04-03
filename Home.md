@@ -27,3 +27,21 @@ Github:
 	a. Create a local Repository for the Eclipse project.
 	b. Commit and push the code.
 	
+
+1. Pushing the code from Local REpository to the Global Repository
+
+2. Github Flow
+
+3. How to update the Master branch created locally?
+
+Sunday we created master branch locally.
+Today we have created new branch 
+Push the branch globally
+Merge the branch in to master branch.
+
+
+**Solution:**
+Locally : Change to master branch
+Pull the changes from Global master branch to local master branch
+
+/ref/heads/master
