@@ -45,3 +45,23 @@ Locally : Change to master branch
 Pull the changes from Global master branch to local master branch
 
 /ref/heads/master
+
+**How to Refresh the branch??**
+
+April 2nd master
+April 2nd Clone the Master branch -> New branch
+April 4th Kena merged the changes into the master branch
+Refreshed the master..upto the date
+
+Before you sent the changes of your branch and generate a pull REquest.
+in Eclipse
+change to master branch -> git pull
+In Git Repositories view ->change to your branch -> git merge from master to your branch
+
+-----------------------------------------------
+**How to resolve the conflicts in githubs?**
+
+in Eclipse
+change to master branch -> git pull we got the latest changes into master locally
+change to your branch -> git merge from master to your branch
+--------------------------------------------------
