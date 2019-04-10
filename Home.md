@@ -81,6 +81,34 @@ https://help.github.com/en/articles/adding-a-new-ssh-key-to-your-github-account
 
 
 **Gitbash Commands:**
+ 
 
-git clone repourl: Download the repository to local
-git branch -> To identify the branches
+* git clone repourl: Download the repository to local
+
+* git branch -> To identify the branches
+
+* git checkout -b <branchname> - To create a branch
+
+* git checkout <branchname> - Switching between the branches
+
+* git add . -> Add all the changes for untracked[NEW FILE]/tracked[Existing file with changes]
+
+* git commit -m "Commit Message"
+
+* git push origin <branchname>-> Provide username and password
+
+* git pull origin master
+
+
+* git merge master -> Merge the local master branch into the Branch
+
+* git log -> to view the commit messages and id's
+
+* git revert commitid
+
+
+
+
+
+
+
