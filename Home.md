@@ -65,3 +65,22 @@ In Git Repositories view ->change to your branch -> git merge from master to you
 *  change to master branch -> git pull we got the latest changes into master locally 
 *  change to your branch -> git merge from master to your branch 
 --------------------------------------------------
+  Github:
+1. Push the code
+2. Create a branch and modify the code
+3. Resolving the conflicts
+
+
+Gitbash:
+command line based tool useful to execute git commands.
+https://git-scm.com/download/win
+
+
+SSH Setup in Github : Perform steps in Gitbash
+https://help.github.com/en/articles/adding-a-new-ssh-key-to-your-github-account
+
+
+**Gitbash Commands:**
+
+git clone repourl: Download the repository to local
+git branch -> To identify the branches
